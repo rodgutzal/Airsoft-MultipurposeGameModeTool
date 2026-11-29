@@ -6,6 +6,8 @@ La opción A usa el módulo LUORNG V8 para dos celdas 18650 (archivo `opcion_a/a
 
 La opción C (v0.9) cambia los módulos comprados por componentes discretos para una PCB propia: módulo ESP32-S3-WROOM-1 N16R8 sin DevKit, alimentación discreta, MAX98357A suelto y USB-C para grabar y depurar. Está en `opcion_c/`, con su propio README y la lista `lista_materiales_v0.9_opcionC.xlsx`.
 
+Cada opción A y B tiene además un diagrama eléctrico de una sola hoja (A2), al estilo de los esquemas de placas comerciales: bloques rotulados (microcontrolador, audio, pantalla, expansor y teclado, entradas, tiras, alimentación), cables dentro de cada bloque con cada condensador unido a los pines que desacopla, y etiquetas solo entre bloques y para los rieles. Está en `opcion_a/airsoft_tool_opcion_A_diagrama.pdf` y `opcion_b/airsoft_tool_opcion_B_diagrama.pdf` (fuente `.kicad_sch` al lado). Se genera con `gen_diagrama.py salida.kicad_sch bom.csv A` (o `B`) y `comparar_netlist.py` confirma que tiene la misma conectividad que el esquemático por etiquetas. La opción C ya está dibujada así (`opcion_c/airsoft_tool_opcion_C.pdf`, v0.9.1).
+
 Las conexiones se hacen por etiqueta de red. Dos etiquetas con el mismo nombre son el mismo nodo. Los dos esquemáticos se generan con `gen_sch.py salida.kicad_sch bom.csv A` (o `B`; necesita la librería de símbolos de KiCad en `/usr/share/kicad/symbols`); se puede editar a mano en KiCad sin problema, pero si se vuelve a correr el script se sobrescriben esos cambios.
 
 ## Asignación de pines del ESP32-S3-DevKitC-1 N16R8
