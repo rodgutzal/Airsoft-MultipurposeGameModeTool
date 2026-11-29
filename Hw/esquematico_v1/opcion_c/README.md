@@ -4,7 +4,7 @@ La opción C quita los tres módulos comprados de v0.8 y los cambia por sus comp
 
 Pantalla, expansor MCP23017, teclado, switches, push button, tiras WS2812B y LED de estado quedan igual que en v0.8 (ver `../README.md`). Las opciones A y B siguen en v0.8 sin cambios.
 
-Archivos: `airsoft_tool_opcion_C.kicad_sch` (KiCad 7, hoja A2), vista rápida en `airsoft_tool_opcion_C.pdf`, lista de materiales en `../lista_materiales_v0.9_opcionC.xlsx`. Se genera con `python3 gen_sch_c.py airsoft_tool_opcion_C.kicad_sch bom.csv` (necesita la librería de símbolos de KiCad en `/usr/share/kicad/symbols`). Desde v0.9.1 (solo cambia el dibujo, la lista de conexiones es la misma de v0.9) cada bloque se dibuja con cables entre los pines que se unen dentro de él, y cada capacitor va cableado a los pines que desacopla, por ejemplo C7 entre los pines 14 (VCC) y 7 (GND) de U5 y C8 entre +5V y GND del conector de DS2. Las etiquetas de red quedan para las señales que pasan de un bloque a otro y para los rieles +3V3, +5V y GND. La alimentación se separó en cuatro sub-bloques (celdas y protección, cargador, reparto de carga y encendido, elevador y regulador). En los símbolos propios de U2 (TP4056), U5 (74AHCT125), U6 (MCP23017), U10 (DW01A) y las tiras se reacomodó el orden de los pines en el dibujo para evitar cruces; los números de pin no cambian.
+Archivos: `airsoft_tool_opcion_C.kicad_sch` (KiCad 7, hoja A2), vista rápida en `airsoft_tool_opcion_C.pdf`, lista de materiales en `lista_materiales_v0.9_opcionC.xlsx`. Se genera con `python3 gen_sch_c.py airsoft_tool_opcion_C.kicad_sch bom.csv` (necesita la librería de símbolos de KiCad en `/usr/share/kicad/symbols`). Desde v0.9.1 (solo cambia el dibujo, la lista de conexiones es la misma de v0.9) cada bloque se dibuja con cables entre los pines que se unen dentro de él, y cada capacitor va cableado a los pines que desacopla, por ejemplo C7 entre los pines 14 (VCC) y 7 (GND) de U5 y C8 entre +5V y GND del conector de DS2. Las etiquetas de red quedan para las señales que pasan de un bloque a otro y para los rieles +3V3, +5V y GND. La alimentación se separó en cuatro sub-bloques (celdas y protección, cargador, reparto de carga y encendido, elevador y regulador). En los símbolos propios de U2 (TP4056), U5 (74AHCT125), U6 (MCP23017), U10 (DW01A) y las tiras se reacomodó el orden de los pines en el dibujo para evitar cruces; los números de pin no cambian.
 
 ## Asignación de pines del ESP32-S3-WROOM-1-N16R8
 
@@ -121,12 +121,12 @@ Lo siguiente no lo pude confirmar con la hoja de datos del fabricante y hay que 
 
 ## Huellas
 
-Desde la propuesta de PCB v0.1 cada símbolo lleva su huella de KiCad (tabla `FOOTPRINT` en `gen_sch_c.py`), así que el esquemático se puede pasar a la PCB con "Update PCB from Schematic". LS1, la bocina, queda fuera de la placa y se conecta en J4. La propuesta, el proyecto de PCB de partida y las razones de cada huella están en `Hw/pcb/pcb_propuesta_v0.3.md`. Ahí se cambian MCP23017 y 74AHCT125 a SOIC, el portapilas doble por dos sencillos y los switches, el teclado, las tiras y la bocina pasan a conectores; la lista de materiales todavía no refleja esos cambios.
+Desde la propuesta de PCB v0.1 cada símbolo lleva su huella de KiCad (tabla `FOOTPRINT` en `gen_sch_c.py`), así que el esquemático se puede pasar a la PCB con "Update PCB from Schematic". LS1, la bocina, queda fuera de la placa y se conecta en J4. La propuesta, el proyecto de PCB de partida y las razones de cada huella están en `pcb/pcb_propuesta_v0.3.md`. Ahí se cambian MCP23017 y 74AHCT125 a SOIC, el portapilas doble por dos sencillos y los switches, el teclado, las tiras y la bocina pasan a conectores; la lista de materiales todavía no refleja esos cambios.
 
 ## Pendientes
 
 - Revisar los puntos de la sección anterior con las hojas de datos.
-- Hacer el ruteo (huellas y colocación de partida en `Hw/pcb`). Para el TPS61022 seguir el ejemplo de layout de TI (lazo de potencia corto entre SW, VOUT y GND). Respetar la zona de la antena del WROOM-1.
+- Hacer el ruteo (huellas y colocación de partida en `pcb/`). Para el TPS61022 seguir el ejemplo de layout de TI (lazo de potencia corto entre SW, VOUT y GND). Respetar la zona de la antena del WROOM-1.
 - Decidir si el ensamble SMD lo hace JLCPCB o PCBWay: TPS61022 (VQFN de 2x2 mm) y MAX98357A (TQFN de 3x3 mm) no se sueldan con cautín.
 - Firmware: control de GPB5 (SD del amplificador) y lectura de GPB6 (USB presente) en U6; corte por batería baja.
 - Medir consumo real y autonomía en el prototipo.

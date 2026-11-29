@@ -6,7 +6,7 @@ Herramienta multipropósito para partidas de airsoft, con hardware y software pr
 
 | Carpeta | Contenido |
 | --- | --- |
-| `Hw` | Hardware: esquemático en KiCad, PDF, lista de materiales, asignación de pines y propuesta de PCB (`Hw/pcb`). |
+| `Hw` | Hardware: esquemático en KiCad, PDF, lista de materiales, asignación de pines y propuesta de PCB y Gerbers de la opción C (`Hw/esquematico_v1/opcion_c/pcb`). |
 | `Sw` | Firmware en ESP-IDF, con su documentación. |
 
 ## Estado
@@ -24,7 +24,7 @@ Dónde leer según lo que necesites:
 | Si quieres... | Lee |
 | --- | --- |
 | Entender el hardware y su pinout | [`Hw/esquematico_v1/README.md`](Hw/esquematico_v1/README.md) |
-| Ver la variante para PCB propia | [`Hw/esquematico_v1/opcion_c/README.md`](Hw/esquematico_v1/opcion_c/README.md) y [`Hw/pcb/pcb_propuesta_v0.3.md`](Hw/pcb/pcb_propuesta_v0.3.md) |
+| Ver la variante para PCB propia | [`Hw/esquematico_v1/opcion_c/README.md`](Hw/esquematico_v1/opcion_c/README.md) y [`pcb_propuesta_v0.3.md`](Hw/esquematico_v1/opcion_c/pcb/pcb_propuesta_v0.3.md) |
 | Entender cómo está organizado el firmware | [`Sw/README.md`](Sw/README.md) |
 | Trabajar en el firmware (reglas, flujo de Git, cómo agregar un driver) | [`Sw/GuiaDesarrollo.md`](Sw/GuiaDesarrollo.md) |
 | Saber qué hace cada función de cada driver | [`Sw/ReferenciaApi.md`](Sw/ReferenciaApi.md) |
