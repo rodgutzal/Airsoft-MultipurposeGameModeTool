@@ -2,7 +2,7 @@
 
 Propuesta de placa para el esquemático v0.9 opción C (`Hw/esquematico_v1/opcion_c`). Cubre forma y tamaño, capas, apilado, colocación por bloques, reglas de ruteo, anchos de pista, huellas y reglas de fabricación para JLCPCB. Junto a este documento está un proyecto KiCad 7 con las huellas colocadas y un ruteo preliminar hecho con Freerouting. v0.1 (8 de noviembre de 2026) traía la colocación sin rutear y v0.2 (12 de noviembre) el ruteo en 4 capas. v0.3 (12 de noviembre) pasa la placa a 2 capas, a pedido de Roy, con la misma colocación, y la vuelve a rutear.
 
-Archivos en `Hw/pcb/`:
+Archivos en `Hw/esquematico_v1/opcion_c/pcb/`:
 
 | Archivo | Qué es |
 | --- | --- |
@@ -291,8 +291,8 @@ Se necesita KiCad 7 con sus librerías (`apt-get update` y luego `apt-get instal
 ```
 cd Hw/esquematico_v1/opcion_c
 python3 gen_sch_c.py airsoft_tool_opcion_C.kicad_sch /tmp/bom.csv
-cd ../../pcb
-kicad-cli sch export netlist --format kicadsexpr -o airsoft_tool_opcion_C.net ../esquematico_v1/opcion_c/airsoft_tool_opcion_C.kicad_sch
+cd pcb
+kicad-cli sch export netlist --format kicadsexpr -o airsoft_tool_opcion_C.net ../airsoft_tool_opcion_C.kicad_sch
 python3.12 gen_pcb.py airsoft_tool_opcion_C.net airsoft_tool_opcion_C.kicad_pcb
 python3.12 dibujar_colocacion.py airsoft_tool_opcion_C.kicad_pcb colocacion_v0.1.png
 python3.12 rutear.py dsn airsoft_tool_opcion_C.kicad_pcb ruteo.dsn

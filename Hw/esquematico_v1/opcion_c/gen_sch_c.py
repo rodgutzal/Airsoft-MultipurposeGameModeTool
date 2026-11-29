@@ -120,7 +120,7 @@ def use_box(name, ref, left, right, width=25.4, desc=""):
 
 
 
-# ---------------------------------------------------------------- huellas (v0.1 de la PCB, ver ../../pcb)
+# ---------------------------------------------------------------- huellas (v0.1 de la PCB, ver pcb/)
 R0603 = "Resistor_SMD:R_0603_1608Metric"
 C0603 = "Capacitor_SMD:C_0603_1608Metric"
 C0805 = "Capacitor_SMD:C_0805_2012Metric"

@@ -2,7 +2,7 @@
 
 Esquemático de la herramienta, pensado para armarse con módulos comerciales. Todo es igual en las dos variantes menos la alimentación.
 
-La opción A usa el módulo LUORNG V8 para dos celdas 18650 (archivo `airsoft_tool.kicad_sch`, vista rápida en `airsoft_tool.pdf`). La opción B es el diseño anterior con TP4056 y MT3608 discretos (archivo `opcion_b/airsoft_tool_opcion_B.kicad_sch`, vista rápida en `opcion_b/airsoft_tool_opcion_B.pdf`). Se construye una sola de las dos.
+La opción A usa el módulo LUORNG V8 para dos celdas 18650 (archivo `opcion_a/airsoft_tool_opcion_A.kicad_sch`, vista rápida en `opcion_a/airsoft_tool_opcion_A.pdf`). La opción B es el diseño anterior con TP4056 y MT3608 discretos (archivo `opcion_b/airsoft_tool_opcion_B.kicad_sch`, vista rápida en `opcion_b/airsoft_tool_opcion_B.pdf`). Se construye una sola de las dos.
 
 La opción C (v0.9) cambia los módulos comprados por componentes discretos para una PCB propia: módulo ESP32-S3-WROOM-1 N16R8 sin DevKit, alimentación discreta, MAX98357A suelto y USB-C para grabar y depurar. Está en `opcion_c/`, con su propio README y la lista `lista_materiales_v0.9_opcionC.xlsx`.
 

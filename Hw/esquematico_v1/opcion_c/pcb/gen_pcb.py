@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Genera la PCB de partida (KiCad 7) de la opcion C a partir del netlist del esquematico.
 
-Uso (desde Hw/pcb):
+Uso (desde Hw/esquematico_v1/opcion_c/pcb):
   kicad-cli sch export netlist --format kicadsexpr -o airsoft_tool_opcion_C.net \
-      ../esquematico_v1/opcion_c/airsoft_tool_opcion_C.kicad_sch
+      ../airsoft_tool_opcion_C.kicad_sch
   python3 gen_pcb.py airsoft_tool_opcion_C.net airsoft_tool_opcion_C.kicad_pcb
 
 Hace: contorno de 145 x 80 mm, 2 capas, huellas colocadas por bloque segun la

@@ -11,7 +11,7 @@ import uuid as _uuid
 LIBDIR = "/usr/share/kicad/symbols"
 VARIANT = (sys.argv[3] if len(sys.argv) > 3 else "A").upper()
 assert VARIANT in ("A", "B")
-PROJECT = "airsoft_tool"
+PROJECT = f"airsoft_tool_opcion_{VARIANT}"
 G = 2.54
 
 
